@@ -1,0 +1,12 @@
+{
+  "name": "library-books-api",
+  "version": "1.0.0",
+  "description": "REST API for managing library books using the Node.js core http module only",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["node", "http", "rest-api", "fs", "json"],
+  "author": "",
+  "license": "ISC"
+}
